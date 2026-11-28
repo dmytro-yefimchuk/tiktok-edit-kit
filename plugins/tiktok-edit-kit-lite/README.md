@@ -16,6 +16,37 @@ phrases whip out, and the video ends with the sound and loops without a seam.
 
 </div>
 
+## Made with the kit
+
+Real edits, each made by Claude with this kit from one message. Click a title for the full video.
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%">
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/techno-anatomy.mp4"><img src="docs/examples/ex-techno.webp" width="200" alt="Анатомія техно"></a><br>
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/techno-anatomy.mp4"><b>Анатомія техно</b></a> ▶ 🔊<br>
+<sub>"Explain techno like that video, in Ukrainian." The kit made its own track (kick, bass, percussion), a bunker scene that reacts to each layer, and Ukrainian captions. 24 s · 9:16</sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/phonk-anatomy.mp4"><img src="docs/examples/ex-phonk.webp" width="200" alt="Phonk Anatomy"></a><br>
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/phonk-anatomy.mp4"><b>Phonk Anatomy</b></a> ▶ 🔊<br>
+<sub>The same format as a phonk version: an original beat (cowbell, 808, drums) and a night-drift scene where every layer has its own motion. 24 s · 9:16</sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/ukraine-film-silent.mp4"><img src="docs/examples/ex-ukraine.webp" width="260" alt="Ukraine film edit"></a><br>
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/ukraine-film-silent.mp4"><b>Ukraine — film edit</b></a> ▶<br>
+<sub>"Like this Italy Super-8 edit, about Ukraine." 11 free stock clips, cut on the reference's frames, with per-shot grade, white holds, a material flag montage and a film gate. 13 s · 4:3</sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/dark-film-rebuild-silent.mp4"><img src="docs/examples/ex-dark.webp" width="260" alt="Dark film rebuild"></a><br>
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/dark-film-rebuild-silent.mp4"><b>Same edit, other clips</b></a> ▶<br>
+<sub>A fresh Claude session with only the kit was given the film edit above and 12 unrelated dark clips. It rebuilt it in ~36 min with nobody helping. 13 s · 4:3</sub>
+</td>
+</tr>
+</table>
+
+<sub>🔊 = the track is ours, so the video has sound. The two film edits are silent here because their sound came from a TikTok; on TikTok you add the sound in the app.</sub>
+
 ## Install
 
 In Claude Code, two commands:
