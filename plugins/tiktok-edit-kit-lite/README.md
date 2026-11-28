@@ -59,7 +59,7 @@ original, **shot by shot**:
 - every cut, including 2-frame montages and dark intros; flashes, light leaks, inverts and the film gate;
 - the grade of each shot (tone match), the motion inside each shot (motion match), and banding;
 - a review page in your language, with **reference | yours** side by side;
-- 8 building blocks;
+- 9 building blocks (anime in beta);
 - about 30 minutes to a first draft. The kit tells you up front which of your clips are too calm or missing.
 
 **[TikTok Edit Kit Pro on Agensi →](https://www.agensi.io)**
@@ -71,7 +71,7 @@ original, **shot by shot**:
 | Kinetic text on the beat | ✓ | ✓ |
 | "Make it like this video" (a file or a link) | | ✓ |
 | Shot-by-shot tone and motion match, side-by-side check | | ✓ |
-| 8 building blocks for clips and photos | 1 | 8 |
+| Building blocks for clips and photos | 1 | 9 |
 | Edits without an example: style from your words | | ✓ |
 
 ## FAQ

@@ -41,13 +41,23 @@ const py = ["python3", "python", "py"].find((p) => { const r = run(p, ["--versio
 if (!py) { bad("python 3 not found"); todo.push(["python", INSTALL.python[pm] || "https://www.python.org/downloads/"]); }
 else {
   const v = run(py, ["--version"]); ok(`${(v.stdout || v.stderr).trim()} (${py})`);
+  // Homebrew / Debian Pythons are "externally managed": `pip install --user` fails there (PEP 668). Use the system package
+  // manager for them, pip --user only where pip is allowed.
+  const managed = run(py, ["-c", "import sysconfig,os,sys; sys.exit(0 if os.path.exists(os.path.join(sysconfig.get_path('stdlib'),'EXTERNALLY-MANAGED')) else 1)"]).status === 0;
+  const pipFor = (pkg, brewName, aptName) => managed
+    ? (pm === "brew" ? `brew install ${brewName}` : pm === "apt-get" ? `sudo apt-get install -y ${aptName}` : pm === "dnf" ? `sudo dnf install -y ${aptName}` : pm === "pacman" ? `sudo pacman -S --noconfirm ${aptName}` : `${py} -m pip install --user --break-system-packages ${pkg}`)
+    : `${py} -m pip install --user ${pkg}`;
   const np = run(py, ["-c", "import numpy; print(numpy.__version__)"]);
   if (np.status === 0) ok(`numpy ${np.stdout.trim()}`);
-  else { bad("numpy not installed"); todo.push(["numpy", `${py} -m pip install --user numpy`]); }
+  else { bad("numpy not installed"); todo.push(["numpy", pipFor("numpy", "numpy", "python3-numpy")]); }
+  // anime / After-Effects references (styles/anime): OpenCV makes flight.py ~10× faster and runs eyes.py; scenedetect finds cuts
+  const cv = run(py, ["-c", "import cv2; print(cv2.__version__)"]);
+  if (cv.status === 0) ok(`opencv ${cv.stdout.trim()} (anime / camera-flight edits)`);
+  else console.log("  INFO opencv not installed (optional: anime / After-Effects edits render ~10× faster and get the viewer check) — " + pipFor("opencv-python-headless", "opencv", "python3-opencv"));
   // optional: yt-dlp lets scripts/fetch.py take a TikTok / Reels / YouTube LINK instead of a file
   const yd = run("yt-dlp", ["--version"]); const ym = run(py, ["-c", "import yt_dlp"]);
   if (yd.status === 0 || ym.status === 0) ok("yt-dlp (links instead of files)");
-  else console.log("  INFO yt-dlp not installed (optional: lets you send a link instead of a file) — " + `${py} -m pip install --user yt-dlp`);
+  else console.log("  INFO yt-dlp not installed (optional: lets you send a link instead of a file) — " + pipFor("yt-dlp", "yt-dlp", "yt-dlp"));
 }
 
 // HyperFrames CLI reachable through npx (downloads on first use)

@@ -1,4 +1,4 @@
-# Install — tiktok-edit-kit-lite 1.3.5
+# Install — tiktok-edit-kit-lite 1.4.0
 
 1. Unzip so that this folder sits at `~/.claude/skills/tiktok-edit-kit-lite/` (all projects) or `<your project>/.claude/skills/tiktok-edit-kit-lite/`.
    `SKILL.md` must be directly inside that folder.

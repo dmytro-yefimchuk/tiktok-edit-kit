@@ -11,7 +11,7 @@ if not (_sh.which("ffmpeg") and _sh.which("ffprobe")):
 try:
     import numpy  # noqa: F401
 except ImportError:
-    _sys.exit("numpy is missing. Run:  python3 -m pip install --user numpy   (or: node scripts/doctor.mjs)")
+    _sys.exit("numpy is missing. Run:  node scripts/doctor.mjs   (it prints the install command that works for your Python)")
 import sys, subprocess, numpy as np
 posted, ours, guide = sys.argv[1:4]
 def pcm(p, sr=8000):

@@ -19,6 +19,7 @@ ap.add_argument("--details", action="store_true", help="also show the reference,
 ap.add_argument("--eta", type=int, help="minutes left (progress page)")
 ap.add_argument("--no-ref", action="store_true", help="an edit made WITHOUT a reference: no compare gate (verify.py must pass instead)")
 ap.add_argument("--explained", default="", help="why each remaining OFF line of compare.md is fine (required when there are OFF lines)")
+ap.add_argument("--eyes", help="anime block: eyes.md (eyes.py --shots) replaces the compare gate; it must be newer than the video")
 a = ap.parse_args()
 if not a.ours:
     import html as _h, os as _o
@@ -36,7 +37,15 @@ if not a.ours:
 <h1 style="font-weight:600">{_h.escape(a.title)}</h1><p>{_h.escape(a.note or _wait)}</p>{('<p><b>' + _h.escape(({"uk": "Лишилось приблизно {m} хв"}.get(a.lang) or "About {m} min left").format(m=a.eta)) + '</b></p>') if a.eta else ''}<ol style="padding-left:20px">{_li}</ol></body></html>""")
     print(a.out); raise SystemExit(0)
 # Gate: the user never sees a draft that was not checked against the reference (blind test 1: skipping this made the user find the misses).
-if a.stage in ("draft", "final") and not a.details and not a.no_ref:
+if a.stage in ("draft", "final") and not a.details and not a.no_ref and a.eyes:
+    import os as _o, sys as _s
+    if not _o.path.exists(a.eyes) or _o.path.getmtime(a.eyes) < _o.path.getmtime(a.ours):
+        _s.exit(f"GATE: run eyes.py <reference> {a.ours} --shots shots.json first ({a.eyes} is missing or older than the video), "
+                "and read the framesheet.py sheets of every flight chain.")
+    _fl = [l.strip() for l in open(a.eyes, encoding="utf-8") if l.startswith("| ") and not l.startswith("| second")]
+    if _fl and not a.explained:
+        _s.exit("GATE: eyes.md still flags moments. Fix them, or pass --explained \"why each is fine\":\n  " + "\n  ".join(_fl))
+elif a.stage in ("draft", "final") and not a.details and not a.no_ref:
     import os as _o, re as _r, sys as _s
     cmp_md = a.compare or "compare-out/compare.md"
     if _o.path.isdir(cmp_md): cmp_md = _o.path.join(cmp_md, "compare.md")      # the folder works too (buyer test)
