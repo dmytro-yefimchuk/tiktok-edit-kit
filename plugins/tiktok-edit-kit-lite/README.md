@@ -23,9 +23,9 @@ Real edits, each made by Claude with this kit from one message. Click a title fo
 <table>
 <tr>
 <td align="center" valign="top" width="25%">
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/techno-anatomy.mp4"><img src="docs/examples/ex-techno.webp" width="200" alt="Анатомія техно"></a><br>
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/techno-anatomy.mp4"><b>Анатомія техно</b></a> ▶ 🔊<br>
-<sub>"Explain techno like that video, in Ukrainian." The kit made its own track (kick, bass, percussion), a bunker scene that reacts to each layer, and Ukrainian captions. 24 s · 9:16</sub>
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/techno-anatomy.mp4"><img src="docs/examples/ex-techno.webp" width="200" alt="Techno Anatomy"></a><br>
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/techno-anatomy.mp4"><b>Techno Anatomy</b></a> ▶ 🔊<br>
+<sub>"Explain techno like that video." The kit made its own track (kick, bass, percussion), a bunker scene that reacts to each layer, and the captions — in any language you write in. 24 s · 9:16</sub>
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/phonk-anatomy.mp4"><img src="docs/examples/ex-phonk.webp" width="200" alt="Phonk Anatomy"></a><br>
@@ -33,9 +33,9 @@ Real edits, each made by Claude with this kit from one message. Click a title fo
 <sub>The same format as a phonk version: an original beat (cowbell, 808, drums) and a night-drift scene where every layer has its own motion. 24 s · 9:16</sub>
 </td>
 <td align="center" valign="top" width="25%">
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/ukraine-film-silent.mp4"><img src="docs/examples/ex-ukraine.webp" width="260" alt="Ukraine film edit"></a><br>
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/ukraine-film-silent.mp4"><b>Ukraine — film edit</b></a> ▶<br>
-<sub>"Like this Italy Super-8 edit, about Ukraine." 11 free stock clips, cut on the reference's frames, with per-shot grade, white holds, a material flag montage and a film gate. 13 s · 4:3</sub>
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/film-edit-silent.mp4"><img src="docs/examples/ex-film.webp" width="260" alt="Film edit"></a><br>
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/film-edit-silent.mp4"><b>Film edit</b></a> ▶<br>
+<sub>"Like this Super-8 travel edit, with my clips." 11 free stock clips, cut on the reference's frames, with per-shot grade, white holds, a material flag montage and a film gate. 13 s · 4:3</sub>
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/dark-film-rebuild-silent.mp4"><img src="docs/examples/ex-dark.webp" width="260" alt="Dark film rebuild"></a><br>

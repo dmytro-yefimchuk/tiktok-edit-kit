@@ -26,4 +26,4 @@ CC BY-SA images: the animations that contain them (depthtext, layered) are share
 
 ## docs/examples (the "Made with the kit" section)
 - **ex-techno, ex-phonk**: fully made by the kit (an HTML scene + a track synthesized by the kit); fonts Press Start 2P, Silkscreen, VT323 (SIL Open Font License).
-- **ex-ukraine, ex-dark**: free stock clips from Pixabay (Pixabay Content License); the full videos are silent because their sound came from a third-party TikTok.
+- **ex-film, ex-dark**: free stock clips from Pixabay (Pixabay Content License); the full videos are silent because their sound came from a third-party TikTok.
