@@ -22,17 +22,12 @@ Real edits, each made by Claude with this kit from a short request. Click a titl
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="50%">
 <a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/techno-anatomy.mp4"><img src="docs/examples/ex-techno.webp" width="210" alt="Techno Anatomy"></a><br>
 <a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/techno-anatomy.mp4"><b>Techno Anatomy</b></a> ▶ 🔊<br>
 <sub>An original techno track (kick, bass, percs) in a bunker rave where every layer drives something: the kick pumps the speakers and the crowd, the bass lights the LED wall, the percs fire the lasers. 24 s · 9:16</sub>
 </td>
-<td align="center" valign="top" width="34%">
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/drop-anatomy-silent.mp4"><img src="docs/examples/ex-drop.webp" width="210" alt="Drop Anatomy"></a><br>
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/drop-anatomy-silent.mp4"><b>Drop Anatomy</b></a> ▶<br>
-<sub>The same idea on a song the user sent: a factory hall where presses, gears and lights run on the song's kick, bass and percs, a dancing crowd, and the drop. 23 s · 9:16</sub>
-</td>
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="50%">
 <a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/phonk-anatomy.mp4"><img src="docs/examples/ex-phonk.webp" width="210" alt="Phonk Anatomy"></a><br>
 <a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/phonk-anatomy.mp4"><b>Phonk Anatomy</b></a> ▶ 🔊<br>
 <sub>An original phonk beat (cowbell, 808, drums) in a night-drift scene where each layer gets its own motion. 24 s · 9:16</sub>
@@ -55,7 +50,7 @@ Real edits, each made by Claude with this kit from a short request. Click a titl
 </tr>
 </table>
 
-<sub>🔊 = the track is ours, so the video has sound. The others are silent here because their sound is someone else's song; on TikTok you add the sound in the app.</sub>
+<sub>🔊 = the track is ours, so the video has sound. The film edits are silent here because their sound is someone else's song; on TikTok you add the sound in the app.</sub>
 
 ## Install
 

@@ -25,6 +25,5 @@ The code is MIT (Lite) / proprietary (Pro). The demo animations (WebP/MP4) conta
 CC BY-SA images: the animations that contain them (depthtext, layered) are shared under the same licence.
 
 ## docs/examples (the "Made with the kit" section)
-- **ex-techno, ex-phonk, and the picture of ex-drop**: fully made by the kit (an HTML scene + a track synthesized by the kit); fonts Press Start 2P, Silkscreen, VT323 (SIL Open Font License).
-- **ex-drop**: the full video is silent because the song (JÁNSZ — "Local Produce") belongs to its author.
+- **ex-techno, ex-phonk**: fully made by the kit (an HTML scene + a track synthesized by the kit); fonts Press Start 2P, Silkscreen, VT323 (SIL Open Font License).
 - **ex-film, ex-dark**: free stock clips from Pixabay (Pixabay Content License); the full videos are silent because their sound came from a third-party TikTok.
