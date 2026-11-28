@@ -18,34 +18,44 @@ phrases whip out, and the video ends with the sound and loops without a seam.
 
 ## Made with the kit
 
-Real edits, each made by Claude with this kit from one message. Click a title for the full video.
+Real edits, each made by Claude with this kit from a short request. Click a title for the full video.
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%">
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/techno-anatomy.mp4"><img src="docs/examples/ex-techno.webp" width="200" alt="Techno Anatomy"></a><br>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/techno-anatomy.mp4"><img src="docs/examples/ex-techno.webp" width="210" alt="Techno Anatomy"></a><br>
 <a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/techno-anatomy.mp4"><b>Techno Anatomy</b></a> ▶ 🔊<br>
-<sub>"Explain techno like that video." The kit made its own track (kick, bass, percussion), a bunker scene that reacts to each layer, and the captions — in any language you write in. 24 s · 9:16</sub>
+<sub>An original techno track (kick, bass, percs) in a bunker rave where every layer drives something: the kick pumps the speakers and the crowd, the bass lights the LED wall, the percs fire the lasers. 24 s · 9:16</sub>
 </td>
-<td align="center" valign="top" width="25%">
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/phonk-anatomy.mp4"><img src="docs/examples/ex-phonk.webp" width="200" alt="Phonk Anatomy"></a><br>
+<td align="center" valign="top" width="34%">
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/drop-anatomy-silent.mp4"><img src="docs/examples/ex-drop.webp" width="210" alt="Drop Anatomy"></a><br>
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/drop-anatomy-silent.mp4"><b>Drop Anatomy</b></a> ▶<br>
+<sub>The same idea on a song the user sent: a factory hall where presses, gears and lights run on the song's kick, bass and percs, a dancing crowd, and the drop. 23 s · 9:16</sub>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/phonk-anatomy.mp4"><img src="docs/examples/ex-phonk.webp" width="210" alt="Phonk Anatomy"></a><br>
 <a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/phonk-anatomy.mp4"><b>Phonk Anatomy</b></a> ▶ 🔊<br>
-<sub>The same format as a phonk version: an original beat (cowbell, 808, drums) and a night-drift scene where every layer has its own motion. 24 s · 9:16</sub>
-</td>
-<td align="center" valign="top" width="25%">
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/film-edit-silent.mp4"><img src="docs/examples/ex-film.webp" width="260" alt="Film edit"></a><br>
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/film-edit-silent.mp4"><b>Film edit</b></a> ▶<br>
-<sub>"Like this Super-8 travel edit, with my clips." 11 free stock clips, cut on the reference's frames, with per-shot grade, white holds, a material flag montage and a film gate. 13 s · 4:3</sub>
-</td>
-<td align="center" valign="top" width="25%">
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/dark-film-rebuild-silent.mp4"><img src="docs/examples/ex-dark.webp" width="260" alt="Dark film rebuild"></a><br>
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/dark-film-rebuild-silent.mp4"><b>Same edit, other clips</b></a> ▶<br>
-<sub>A fresh Claude session with only the kit was given the film edit above and 12 unrelated dark clips. It rebuilt it in ~36 min with nobody helping. 13 s · 4:3</sub>
+<sub>An original phonk beat (cowbell, 808, drums) in a night-drift scene where each layer gets its own motion. 24 s · 9:16</sub>
 </td>
 </tr>
 </table>
 
-<sub>🔊 = the track is ours, so the video has sound. The two film edits are silent here because their sound came from a TikTok; on TikTok you add the sound in the app.</sub>
+<table>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/film-edit-silent.mp4"><img src="docs/examples/ex-film.webp" width="300" alt="Film edit"></a><br>
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/film-edit-silent.mp4"><b>Film edit</b></a> ▶<br>
+<sub>"Like this Super-8 travel edit, with my clips." 11 free stock clips cut on the reference's frames, with per-shot grade, white holds and a film gate. 13 s · 4:3</sub>
+</td>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/dark-film-rebuild-silent.mp4"><img src="docs/examples/ex-dark.webp" width="300" alt="Same edit, other clips"></a><br>
+<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/dark-film-rebuild-silent.mp4"><b>Same edit, other clips</b></a> ▶<br>
+<sub>A fresh Claude session with only the kit rebuilt the film edit from 12 unrelated dark clips in ~36 min, with nobody helping. 13 s · 4:3</sub>
+</td>
+</tr>
+</table>
+
+<sub>🔊 = the track is ours, so the video has sound. The others are silent here because their sound is someone else's song; on TikTok you add the sound in the app.</sub>
 
 ## Install
 
