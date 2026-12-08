@@ -23,13 +23,13 @@ Real edits, each made by Claude with this kit from a short request. Click a titl
 <table>
 <tr>
 <td align="center" valign="top" width="50%">
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/drop-anatomy-silent.mp4"><img src="docs/examples/ex-drop.webp" width="210" alt="Drop Anatomy"></a><br>
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/drop-anatomy-silent.mp4"><b>Drop Anatomy</b></a> ▶<br>
+<a href="https://github.com/dmytro-yefimchuk/tiktok-edit-kit/releases/download/examples/drop-anatomy-silent.mp4"><img src="docs/examples/ex-drop.webp" width="210" alt="Drop Anatomy"></a><br>
+<a href="https://github.com/dmytro-yefimchuk/tiktok-edit-kit/releases/download/examples/drop-anatomy-silent.mp4"><b>Drop Anatomy</b></a> ▶<br>
 <sub>"Explain this song like that video." A factory hall where presses, gears and lights run on the song's kick, bass and percs, a detailed dancing crowd, and the drop. 23 s · 9:16</sub>
 </td>
 <td align="center" valign="top" width="50%">
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/phonk-anatomy.mp4"><img src="docs/examples/ex-phonk.webp" width="210" alt="Phonk Anatomy"></a><br>
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/phonk-anatomy.mp4"><b>Phonk Anatomy</b></a> ▶ 🔊<br>
+<a href="https://github.com/dmytro-yefimchuk/tiktok-edit-kit/releases/download/examples/phonk-anatomy.mp4"><img src="docs/examples/ex-phonk.webp" width="210" alt="Phonk Anatomy"></a><br>
+<a href="https://github.com/dmytro-yefimchuk/tiktok-edit-kit/releases/download/examples/phonk-anatomy.mp4"><b>Phonk Anatomy</b></a> ▶ 🔊<br>
 <sub>An original phonk beat (cowbell, 808, drums) in a night-drift scene where each layer gets its own motion. 24 s · 9:16</sub>
 </td>
 </tr>
@@ -38,13 +38,13 @@ Real edits, each made by Claude with this kit from a short request. Click a titl
 <table>
 <tr>
 <td align="center" valign="top" width="50%">
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/film-edit-silent.mp4"><img src="docs/examples/ex-film.webp" width="300" alt="Film edit"></a><br>
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/film-edit-silent.mp4"><b>Film edit</b></a> ▶<br>
+<a href="https://github.com/dmytro-yefimchuk/tiktok-edit-kit/releases/download/examples/film-edit-silent.mp4"><img src="docs/examples/ex-film.webp" width="300" alt="Film edit"></a><br>
+<a href="https://github.com/dmytro-yefimchuk/tiktok-edit-kit/releases/download/examples/film-edit-silent.mp4"><b>Film edit</b></a> ▶<br>
 <sub>"Like this Super-8 travel edit, with my clips." 11 free stock clips cut on the reference's frames, with per-shot grade, white holds and a film gate. 13 s · 4:3</sub>
 </td>
 <td align="center" valign="top" width="50%">
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/dark-film-rebuild-silent.mp4"><img src="docs/examples/ex-dark.webp" width="300" alt="Same edit, other clips"></a><br>
-<a href="https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit/releases/download/examples/dark-film-rebuild-silent.mp4"><b>Same edit, other clips</b></a> ▶<br>
+<a href="https://github.com/dmytro-yefimchuk/tiktok-edit-kit/releases/download/examples/dark-film-rebuild-silent.mp4"><img src="docs/examples/ex-dark.webp" width="300" alt="Same edit, other clips"></a><br>
+<a href="https://github.com/dmytro-yefimchuk/tiktok-edit-kit/releases/download/examples/dark-film-rebuild-silent.mp4"><b>Same edit, other clips</b></a> ▶<br>
 <sub>A fresh Claude session with only the kit rebuilt the film edit from 12 unrelated dark clips in ~36 min, with nobody helping. 13 s · 4:3</sub>
 </td>
 </tr>
@@ -57,7 +57,7 @@ Real edits, each made by Claude with this kit from a short request. Click a titl
 In Claude Code, two commands:
 
 ```
-/plugin marketplace add yefimchuk-mabel-insight/tiktok-edit-kit
+/plugin marketplace add dmytro-yefimchuk/tiktok-edit-kit
 /plugin install tiktok-edit-kit-lite@tiktok-edit-kit
 ```
 

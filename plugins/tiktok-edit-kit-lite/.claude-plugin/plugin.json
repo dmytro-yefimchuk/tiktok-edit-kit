@@ -4,11 +4,11 @@
   "version": "1.4.0",
   "description": "Beat-synced kinetic-text TikTok/Reels videos with HyperFrames: words land on the beat, video ends with the sound, seamless loop.",
   "author": {
-    "name": "yefimchuk-mabel-insight",
-    "url": "https://github.com/yefimchuk-mabel-insight"
+    "name": "dmytro-yefimchuk",
+    "url": "https://github.com/dmytro-yefimchuk"
   },
-  "homepage": "https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit",
-  "repository": "https://github.com/yefimchuk-mabel-insight/tiktok-edit-kit",
+  "homepage": "https://github.com/dmytro-yefimchuk/tiktok-edit-kit",
+  "repository": "https://github.com/dmytro-yefimchuk/tiktok-edit-kit",
   "license": "MIT",
   "keywords": [
     "video",
